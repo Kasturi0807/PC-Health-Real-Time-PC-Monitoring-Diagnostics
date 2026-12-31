@@ -27,5 +27,3 @@ PC Health is a Python-based system that monitors computer performance in real ti
 - Performance reports and alerts.
 - Long-term performance analysis.
 
-## Author
-Created as a personal project to explore Python, system monitoring, backend development and data visualization.
